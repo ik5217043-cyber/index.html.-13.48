@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bocah 15 Tahun Sudah Jadi Mafia Kelas Kakap, Ini Sosoknya - CNBC Indonesia</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #140005;
+      color: #222;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* Judul Utama */
+    .main-title {
+      padding: 16px 20px;
+      margin: 0 0 12px 0;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #8b0000 0%, #000 100%);
+      color: rgb(238, 228, 228);
+      font-size: 28px;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .byline {
+      color: #474646;
+      font-size: 14px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .thumbnail {
+      width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .thumbnail img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .caption {
+      font-size: 12px;
+      color: #363535;
+      text-align: center;
+      padding: 8px;
+      background: #f5f5f5;
+    }
+
+    /* Sub-judul bagian */
+    .section-header {
+      padding: 12px 16px;
+      margin: 32px 0 20px 0;
+      border-radius: 6px;
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+    }
+    .section-1 { background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); }
+    .section-2 { background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%); }
+    .section-3 { background: linear-gradient(135deg, #0f2027 0%, #203a43, #2c5364); }
+
+    /* Paragraf dengan warna latar bergantian */
+    .article p {
+      margin-bottom: 16px;
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+    .para-1 { background-color: #fbfcff; } /* Biru muda */
+    .para-2 { background-color: #fff8f8; } /* Merah muda pucat */
+    .para-3 { background-color: #f0f4f0; } /* Hijau mint */
+    .para-4 { background-color: #f8f9ff; }
+    .para-5 { background-color: #fff8f8; }
+    .para-6 { background-color: #f0f4f0; }
+    .para-7 { background-color: #f8f9ff; }
+    .para-8 { background-color: #fff8f8; }
+    .para-9 { background-color: #f0f4f0; }
+    .para-10 { background-color: #f8f9ff; }
+    .para-11 { background-color: #fff8f8; }
+    .para-12 { background-color: #f0f4f0; }
+    .para-13 { background-color: #f8f9ff; }
+    .para-14 { background-color: #fff8f8; }
+    .para-15 { background-color: #f0f4f0; }
+    .para-16 { background-color: #f8f9ff; }
+    .para-17 { background-color: #fff8f8; }
+    .para-18 { background-color: #f0f4f0; }
+    .para-19 { background-color: #f8f9ff; }
+    .para-20 { background-color: #fff8f8; }
+
+    /* Kolom Komentar */
+    .comments-section {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 2px solid #423c3c;
+    }
+    .comments-section h2 {
+      font-size: 22px;
+      margin-bottom: 20px;
+      color: #000;
+    }
+    .comment-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .comment-form input,
+    .comment-form textarea {
+      padding: 10px;
+      border: 1px solid #706a6a;
+      border-radius: 6px;
+      font-family: inherit;
+    }
+    .comment-form textarea {
+      height: 100px;
+      resize: vertical;
+    }
+    .comment-form button {
+      background: #0078d4;
+      color: rgb(255, 249, 249);
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .comment-form button:hover {
+      background: #005a9e;
+    }
+
+    .comments-list {
+      margin-top: 20px;
+    }
+    .comment {
+      background: #f9f9f9;
+      padding: 14px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      border-left: 4px solid #0078d4;
+    }
+    .comment .author {
+      font-weight: bold;
+      color: #333;
+    }
+    .comment .date {
+      font-size: 12px;
+      color: #888;
+      margin-bottom: 6px;
+    }
+    .comment .content {
+      color: #222;
+    }
+
+    .tags {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid #948686;
+    }
+    .tags span {
+      background: #ada8a8;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      margin-right: 6px;
+      color: #333;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #a39898;
+      color: #8a8484;
+      font-size: 13px;
+      text-align: center;
+    }
+    footer a {
+      color: #0078d4;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="main-title">Bocah 15 Tahun Sudah Jadi Mafia Kelas Kakap, Ini Sosoknya</h1>
+    <div class="byline">Redaksi, CNBC Indonesia<br>28 November 2025 21:00</div>
+
+    <div class="thumbnail">
+      <img src="https://thumbs.dreamstime.com/z/hacker-man-typing-laptop-hacking-computer-system-hacker-man-typing-laptop-hacking-computer-system-male-mask-pullover-171765016.jpg" alt="Ilustrasi hacker">
+      <div class="caption">Ilustrasi hacker sedang bekerja. (Sumber: Dreamstime)</div>
+    </div>
+
+    <div class="article">
+      <p class="para-1"><strong>Jakarta, CNBC Indonesia</strong> - Salah satu geng mafia hacker kawakan yang membuat heboh tahun ini adalah 'Scattered LAPSUS$ Hunters' (SLSH). Kabarnya, geng ini terbentuk dari penggabungan tiga grup hacker, yakni 'Scattered Spider', 'LAPSUS$', dan 'ShinyHunters'.</p>
+
+      <p class="para-2">Anggota geng ini berasal dari banyak saluran obrolan yang sama di Com, komunitas penjahat siber yang sebagian besar berbicara dengan bahasa Inggris dan beroperasi melalui lautan server Telegram dan Discord.</p>
+
+      <p class="para-3">SLSH mendominasi pemberitaan sepanjang 2025 lantaran aksinya secara teratur mencuri data dan melakukan pemerasan massal secara publik terhadap puluhan perusahaan besar.</p>
+
+      <p class="para-4">Pada Mei lalu, SLSH melancarkan kampanye peretasan dengan memanfaatkan mekanisme 'social engineering' untuk menjerat korban. Beberapa perusahaan terdampak peretasan besar-besaran tersebut adalah Toyota, FedEX, Disney/Hulu, dan UPS.</p>
+
+      <p class="para-5">Di balik aksi peretasan canggih tersebut, SLSH ternyata dikendalikan oleh bocah berusia 15 tahun dengan moniker 'Rey'. Rey merupakan 'wajah' publik SLSH selama ini, meski tak jelas berapa orang yang berada di balik SLSH.</p>
+
+      <p class="para-6">Awal pekan ini, Rey mengonfirmasi identitas aslinya dan setuju untuk diwawancara oleh blog keamanan siber KrebsOnSecurity. Blog yang dijalankan oleh Brian Krebs, wartawan investigasi keamanan siber yang pernah bekerja untuk The Washington Post dalam periode 1995-2009.</p>
+
+      <p class="para-7">KrebsOnSecurity berhasil melacak Rey dan menghubungi sang ayah. Akhirnya, Rey sepakat untuk melakukan wawancara eksklusif setelah identitasnya terbongkar.</p>
+
+      <p class="para-8">Sebagai konteks, SLSH biasanya menggunakan tool dari geng ransomware lain dalam melakukan penyerangan, termasuk dari ALPHV/BlackCat, Qilin, RansomHub, dan DragonForce. Namun, pada pekan lalu, SLSH mengumumkan tool ransomware-as-a-service (RaaS) buatan sendiri di channel Telegram mereka.</p>
+
+      <p class="para-9">RaaS itu dinamai 'ShinySp1d3r'. Rey merupakan sosok yang bertanggung jawab dengan peluncuran ShinySp1d3r dan saat ini merupakan 1 dari 3 administrator utama channel Telegram SLSH.</p>
+
+      <p class="para-10">Sebelumnya, Rey merupakan administrator situs kebocoran data Hellcat, yakni geng ransomware yang muncul pada akhir 2024 dan terlibat dalam penyerangan beberapa perusahaan termasuk Schneider Electric, Telefonica, dan Orange Romania.</p>
+
+      <p class="para-11">Pada 2024, Rey juga sempat menjadi administrator di BreachForums, forum kejahatan siber asal Inggris yang domainnya sudah berkali-kali diblokir oleh FBI dan otoritas internasional.</p>
+
+      <p class="para-12">Pada April 2025, Rey membagikan informasi terkait penggerebekan BreachForums oleh FBI melalui unggahan di X. Sepanjang tahun lalu, Rey beberapa kali melakukan kesalahan dalam operasi keamanan kritis, sehingga memberikan informasi terkait identitas dan lokasinya.</p>
+
+      <div class="section-header section-1">Kronologi Identitas Rey Terbongkar</div>
+
+      <p class="para-13">Menurut firma intelijen siber 'Intel 471', Rey merupakan pengguna aktif dalam beberapa reinkarnasi BreachForums selama 2 tahun terakhir. Ia telah membagikan lebih dari 200 unggahan sejak Februari 2024 hingga Januari 2024.</p>
+
+      <p class="para-14">Intel 471 mengatakan Rey sebelumnya menggunakan moniker 'Hikki-Chan' di BreachForums, ketika ia pertama kali diduga membagikan data curian dari Pusat Pencegahan dan Kontrol Bencana AS (CDC).</p>
+
+      <p class="para-15">Hikki-Chan sempat membagikan akun Telegram miliknya dengan username @wristmug. Dalam akun tersebut, ia sempat membagikan tangkapan layar berisi ancaman dari hacker lain yang mengklaim telah membobolnya.</p>
+
+      <p class="para-16">Tangkapan layar tersebut memang sudah diedit sebelum dibagikan, tetapi ada informasi email yang terpampang. Intel 471 mengatakan alamat email tersebut terdeteksi merupakan milik anggota BreachForums dengan username 'o5tdev'.</p>
+
+      <p class="para-17">Saat mencari kata kunci itu di Google, tampak 'o5tdev' sebelumnya terlibat dalam aksi pembungkaman situs dengan pesan pro-Palestina. o5tdev diyakini merupakan bagian dari kelompok bernama 'Tim Cyb3r Drag0nz'.</p>
+
+      <p class="para-18">Laporan SentinelOne pada 2023 lalu menggambarkan 'Tim Cyb3r Drag0nz' sebagai kelompok hacktivist dengan rekam jejak melancarkan serangan DDoS dan perusakan siber, serta terlibat dalam aktivitas kebocoran data.</p>
+
+      <p class="para-19">"Tim Cyb3r Drag0nz mengklaim telah membocorkan data lebih dari satu juta warga negara Israel yang tersebar di berbagai kebocoran," lapor SentinelOne, dikutip dari KrebsOnSecurity.</p>
+
+      <p class="para-20">"Hingga saat ini, kelompok tersebut telah merilis beberapa arsip .RAR yang diduga berisi informasi pribadi warga negara di seluruh Israel," SentinelOne menuturkan.</p>
+
+      <p class="para-1">Perusahaan intelijen siber Flashpoint menemukan bahwa pengguna Telegram 'o5tdev' aktif pada 2023 dan awal 2024. Akun itu mengunggah postingan dalam bahasa Arab di kanal-kanal anti-Israel seperti 'Ghost of Palestine'.</p>
+
+      <div class="section-header section-2">Bocah Berusia 15 Tahun</div>
+
+      <p class="para-2">Flashpoint menunjukkan bahwa akun Telegram Rey (ID7047194296) aktif dalam channel bernama 'Jacuzzi' yang fokus pada kejahatan siber. Pengguna ini membagikan beberapa detail pribadi, misalnya mengatakan ayahnya adalah seorang pilot.</p>
+
+      <p class="para-3">Pada 2024, Rey mengklaim sebagai sosok berusia 15 tahun dan memiliki keluarga di Irlandia. Secara spesifik, Rey disebut dalam beberapa obrolan Telegram. Ia dikatakan berketurunan Irlandia, bahkan sempat mengunggah nama tengah 'Ginty'.</p>
+
+      <p class="para-4">Spycloud mengindeks ratusan kredensial yang dicuri dari [email protected], dan detail tersebut menunjukkan bahwa komputer Rey adalah perangkat Microsoft Windows bersama yang berlokasi di Amman, Yordania.</p>
+
+      <p class="para-5">Data kredensial yang dicuri dari Rey pada awal 2024 menunjukkan adanya beberapa pengguna PC yang terinfeksi, tetapi semuanya memiliki nama belakang yang sama, Khader, dan alamat di Amman, Yordania.</p>
+
+      <p class="para-6">Data 'isi otomatis' yang dicuri dari PC keluarga Rey berisi entri untuk Zaid Khader (46 tahun) yang menyebutkan nama gadis ibunya adalah Ginty. Data pencuri informasi juga menunjukkan Zaid Khader sering mengakses situs web internal karyawan Royal Jordanian Airlines.</p>
+
+      <div class="section-header section-3">Identitas Rey Sebenarnya</div>
+
+      <p class="para-7">Data pencuri informasi tersebut memperjelas bahwa nama lengkap Rey adalah Saif Al-Din Khader. Karena tidak berhasil menghubungi Saif secara langsung, KrebsOnSecurity mengirimkan email kepada ayahnya, Zaid.</p>
+
+      <p class="para-8">Pesan tersebut meminta sang ayah untuk membalas melalui email, telepon, atau Signal, menjelaskan bahwa putranya tampaknya terlibat dalam konspirasi kejahatan siber yang serius.</p>
+
+      <p class="para-9">Kurang dari 2 jam setelahnya, KrebsOnSecurity menerima pesan di Signal dari Saif. Ia mengatakan sang ayah mencurigai email tersebut merupakan penipuan dan meneruskan isinya kepada dirinya.</p>
+
+      <p class="para-10">"Saya melihat email Anda. Sayangnya, saya rasa ayah tidak akan meresponsnya karena dia pikir ini adalah email scam," kata Saif yang kemudian mengatakan kepada KrebsOnSecurity bahwa ia akan memasuki usia 16 tahun pada bulan depan.</p>
+
+      <p class="para-11">"Jadi, saya memutuskan berbicara langsung kepada Anda," kata Saif.</p>
+
+      <p class="para-12">Saif menjelaskan bahwa ia sebenarnya ingin lepas dari SLSH. Saat ditanya kenapa terlibat dalam peluncuran ShinySp1d3r, Saif mengatakan ia tak bisa tiba-tiba keluar.</p>
+
+      <p class="para-13">"Saya mencoba untuk membersihkan semua keterlibatan saya [di SLSH], lalu move on," ujarnya.</p>
+
+      <p class="para-14">Ia juga mengatakan bahwa ShinySp1d3r hanyalah versi modifikasi dari ransomware Hellcat, hanya diperbarui dengan software AI.</p>
+
+      <p class="para-15">"Pada dasarnya, saya sudah membagikan kode sumber ransomware Hellcat," kata Saif.</p>
+
+      <p class="para-16">Saif mengklaim ia telah menghubungi akun Telegram 'Operation Endgame' secara sukarela. Operation Endgame merupakan nama kode untuk operasi penegakan hukum yang sedang berlangsung dan menargetkan layanan kejahatan siber, vendor, serta konsumennya.</p>
+
+      <p class="para-17">"Saya sudah berkooperasi dengan penegak hukum. Sebenarnya saya sudah berbicara dengan mereka sejak Juni lalu. Saya menceritakan semuanya kepada mereka. Saya sudah tidak berbuat apa-apa, termasuk terlibat dalam pembobolan perusahaan, sejak September," ia menjelaskan.</p>
+
+      <p class="para-18">Menurut Saif, cerita-cerita yang beredar tentang dirinya saat ini hanya akan membahayakan kerja sama yang telah ia lakukan dengan otoritas penegakan hukum. Ia juga mengatakan tak tahu apakah otoritas Eropa dan AS sudah mengontak pemerintah Yordania tentang keterlibatannya dengan SLSH.</p>
+
+      <p class="para-19">"Berita-berita yang ada akan menimbulkan banyak tekanan yang tidak diinginkan dan akan mempersulit keadaan jika saya mau bekerja sama," kata Saif.</p>
+
+      <p class="para-20">"Saya tidak yakin apa yang akan terjadi. Mereka bilang sudah menghubungi beberapa negara terkait permintaan saya, tetapi sudah seminggu penuh dan saya tidak mendapat kabar terbaru dari mereka," ia menuturkan.</p>
+
+      <p class="para-1">Saif membagikan tangkapan layar yang mengindikasikan ia mengontak otoritas Europol pada bulan lalu. Namun, ia tidak bisa menyebut nama orang yang dihubungi. Klaim ini juga tak bisa diverifikasi oleh KrebsOnSecurity.</p>
+
+      <p class="para-2">"Saya tak begitu peduli. Saya hanya ingin move on dari semua ini, bahkan jika artinya saya harus menghabiskan waktu di penjara, atau apapun yang mereka katakan," Saif memungkasi.</p>
+
+      <p class="para-3"><strong>(fab/fab)</strong></p>
+    </div>
+
+    <!-- Kolom Komentar -->
+    <div class="comments-section">
+      <h2>Kirim Komentar</h2>
+      <form id="commentForm" class="comment-form">
+        <input type="text" id="author" placeholder="Nama Anda" required>
+        <textarea id="content" placeholder="Tulis komentar Anda di sini..." required></textarea>
+        <button type="submit">Kirim Komentar</button>
+      </form>
+
+      <div class="comments-list" id="commentsList">
+        <p><em>Belum ada komentar</em></p>
+      </div>
+    </div>
+
+    <div class="tags">
+      <span>#mafia siber</span>
+      <span>#hacker remaja</span>
+      <span>#kejahatan siber</span>
+      <span>#identitas hacker</span>
+      <span>#scattered lapsus$ hunters</span>
+    </div>
+
+    <footer>
+      <p>©2025 CNBC Indonesia, A Transmedia Company</p>
+      <p>Baca artikel lengkap di: <a href="https://www.cnbcindonesia.com/tech/20251128142208-37-689390/bocah-15-tahun-sudah-jadi-mafia-kelas-kakap-ini-sosoknya" target="_blank">cnbcindonesia.com</a></p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('commentForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const author = document.getElementById('author').value.trim();
+      const content = document.getElementById('content').value.trim();
+      const now = new Date();
+      const dateStr = now.toLocaleString('id-ID');
+
+      const commentEl = document.createElement('div');
+      commentEl.className = 'comment';
+      commentEl.innerHTML = `
+        <div class="author">${author}</div>
+        <div class="date">${dateStr}</div>
+        <div class="content">${content}</div>
+      `;
+
+      const commentsList = document.getElementById('commentsList');
+      if (commentsList.querySelector('p')) commentsList.innerHTML = '';
+      commentsList.prepend(commentEl);
+
+      document.getElementById('author').value = '';
+      document.getElementById('content').value = '';
+
+      let comments = JSON.parse(localStorage.getItem('comments')) || [];
+      comments.unshift({ author, content, date: dateStr });
+      localStorage.setItem('comments', JSON.stringify(comments));
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const saved = JSON.parse(localStorage.getItem('comments')) || [];
+      const commentsList = document.getElementById('commentsList');
+      if (saved.length > 0) {
+        commentsList.innerHTML = '';
+        saved.forEach(c => {
+          const el = document.createElement('div');
+          el.className = 'comment';
+          el.innerHTML = `
+            <div class="author">${c.author}</div>
+            <div class="date">${c.date}</div>
+            <div class="content">${c.content}</div>
+          `;
+          commentsList.appendChild(el);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
